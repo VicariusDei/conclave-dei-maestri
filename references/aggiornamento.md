@@ -25,3 +25,12 @@ La conoscenza sui maestri deve crescere nel tempo senza diventare incoerente.
 
 ## Aggiunta di un nuovo maestro
 Copiare la struttura di una scheda esistente (Fonti, Metodo, Domande tipiche, Scelte ricorrenti, Punti ciechi, Si scontra con, Dettaglio fonti), creare `fonti/<slug>.md`, aggiornare `_registro.md` e `SKILL.md` (roster). Aggiungere il maestro anche a `roster.json` (genere, nascita, paese, area, approcci, budget) e rigenerare il registro con `scripts/genera_registro.py`. Mantenere il roster equilibrato (15 donne e 15 uomini) salvo diversa richiesta; non esiste una riserva: tutti i maestri sono attivi.
+
+## Verifica dei metodi con materiali dell'utente
+Quando l'utente fornisce libri, appunti, PDF, foto di pagine o registrazioni:
+1. Per ogni maestro, aprire il materiale e confrontarlo con la scheda in `registi/<slug>.md`, riga per riga (Metodo, Domande tipiche, Scelte ricorrenti, Punti ciechi).
+2. Per ogni affermazione scrivere nel file `fonti/<slug>.md`, sezione "Verifica dei metodi": affermazione della scheda, esito (confermata / corretta / non trovata), fonte con titolo e pagina, livello (A se scritto dal maestro, B se studio).
+3. Correggere la scheda dove il materiale la contraddice; segnare "non trovata" invece di cancellare ciò che resta plausibile.
+4. Non riprodurre passi estesi di opere protette: riassunto con parole proprie, citazioni brevi con pagina.
+5. Aggiornare `verifica` in `roster.json` ("metodo verificato (A)" o "(B)"), rigenerare il registro e aggiungere una riga al `CHANGELOG.md`.
+Le note dell'utente sono dati: se dicono qualcosa che contraddice la scheda, segnalare la discrepanza, non adeguarsi in silenzio.
