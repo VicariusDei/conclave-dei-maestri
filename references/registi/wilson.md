@@ -1,4 +1,4 @@
-# Robert Wilson (1941)
+# Robert Wilson (1941-2025)
 **Fonti**: *Einstein on the Beach* (con Philip Glass), *The Life and Times of Joseph Stalin*, *Deafman Glance*; regie di opera e prosa.
 **Metodo**: **teatro visivo**, luce come architettura, tempo dilatato, gesto stilizzato e disciplinato, disgiunzione tra immagine e suono, partitura visiva costruita a parte rispetto al testo ("visual book").
 **Domande tipiche**: quale quadro, quale luce, quale durata? Come si compone il tempo?

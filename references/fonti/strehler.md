@@ -19,3 +19,13 @@ Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnal
 
 ## Verifiche 2026-12-20
 - Date di nascita/morte e dati biografici essenziali confrontati con Wikipedia (EN): https://en.wikipedia.org/wiki/Giorgio_Strehler [C]. Nessuna discrepanza con la scheda. Il contenuto metodologico resta da verificare su fonti A/B.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Giorgio_Strehler (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://it.scribd.com/doc/75461718/Giorgio-Strehler-e-il-mantello-delle-magie
+- http://tls.theaterwissenschaft.ch/wiki/Giorgio_Strehler
+- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jn20000701729&CON_LNG=ENG
+- https://ci.nii.ac.jp/author/DA01063786?l=en
+- https://authority.bibsys.no/authority/rest/authorities/html/90225748
+- http://data.bibliotheken.nl/id/thes/p068391234
+- https://web.archive.org/web/20170914170210/http://strehler.org/

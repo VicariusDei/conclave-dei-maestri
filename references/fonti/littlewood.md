@@ -21,3 +21,20 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli di
 
 ## Da recuperare
 Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnalazioni dalla memoria o da risultati di ricerca visti solo come titolo. Vanno aperte e verificate prima di essere trattate come fatto.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Joan_Littlewood (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://news.bbc.co.uk/1/hi/uk/1628351.stm
+- https://www.theguardian.com/culture-professionals-network/culture-professionals-blog/2014/jan/06/fun-palaces-joan-littlewood-culture
+- https://www.rsc.org.uk/miss-littlewood/
+- https://www.theguardian.com/world/2008/mar/04/secondworldwar.past
+- https://www.independent.co.uk/news/obituaries/joan-littlewood-643497.html
+- https://www.telegraph.co.uk/culture/theatre/3583060/My-friend-Joan-the-director-who-hated-acting.html
+- https://www.scotsman.com/news/obituaries/joan-littlewood-1-622258
+- https://www.ibdb.com/broadway-cast-staff/15451
+- http://www.stratfordeast.com/about-us/the-theatre/history/
+- http://www.bl.uk/projects/theatrearchive/greeneintro.html
+- http://www.britishtheatreguide.info/articles/littlewood.htm
+- http://www.britishtheatreguide.info/news/JoanLittlewood.htm
+- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0164826&CON_LNG=ENG
+- http://data.bibliotheken.nl/id/thes/p070412030

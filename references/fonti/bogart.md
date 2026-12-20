@@ -21,3 +21,17 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli di
 
 ## Da recuperare
 Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnalazioni dalla memoria o da risultati di ricerca visti solo come titolo. Vanno aperte e verificate prima di essere trattate come fatto.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Anne_Bogart (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://sophiehunter.net/thehuntress
+- http://www.jayscheib.com/pdf_files/jayscheib_cv.pdf
+- http://www.dianepaulus.net/press/paulusAmericanTheatre.html
+- http://www.kimweild.com/about/
+- https://authority.bibsys.no/authority/rest/authorities/html/1041073
+- https://arts.columbia.edu/news/theaanson-mount-98-performs-mankind-written-robert-ohara-96
+- https://www.leverhulme.ac.uk/sites/default/files/VP%20March%202018_v2.pdf
+- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=js20011212034&CON_LNG=ENG
+- https://web.archive.org/web/20180718204909/https://www.leverhulme.ac.uk/sites/default/files/VP%20March%202018_v2.pdf
+- http://data.bibliotheken.nl/id/thes/p301928479
+- https://ci.nii.ac.jp/author/DA13146949?l=en

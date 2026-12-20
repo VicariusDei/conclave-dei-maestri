@@ -8,7 +8,7 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli: A
 - (da cercare)
 
 ## Interviste, articoli, video e pagine web
-- Wikipedia: https://en.wikipedia.org/wiki/Marta_G%C3%B3rnicka [C, da aprire]
+- Wikipedia: https://en.wikipedia.org/wiki/Marta_G%C3%B3rnicka [D, pagina EN non trovata il 2026-12-20]
 
 ## Archivi e istituzioni ufficiali
 - Chór Kobiet / Political Voice Institute [D]

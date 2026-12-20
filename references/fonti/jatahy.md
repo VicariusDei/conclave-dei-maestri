@@ -25,3 +25,6 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli di
 
 ## Da recuperare
 Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnalazioni dalla memoria o da risultati di ricerca visti solo come titolo. Vanno aperte e verificate prima di essere trattate come fatto.
+
+## Nota 2026-12-20
+Nessuna pagina Wikipedia EN utilizzabile: usare il sito ufficiale e gli articoli accademici sopra.

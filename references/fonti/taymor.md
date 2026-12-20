@@ -23,3 +23,20 @@ Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnal
 
 ## Verifiche 2026-12-20
 - Date di nascita/morte e dati biografici essenziali confrontati con Wikipedia (EN): https://en.wikipedia.org/wiki/Julie_Taymor [C]. Nessuna discrepanza con la scheda. Il contenuto metodologico resta da verificare su fonti A/B.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Julie_Taymor (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://www.filmreference.com/film/18/Julie-Taymor.html
+- http://www.nmwa.org/news/news.asp?newsid=29
+- http://www.oberlin.edu/alummag/oampast/oam_spring98/Alum_n_n/julie.html
+- http://www.life.com/celebrity-pictures/82034238/2002-venice-film-festival-opening-night-frida-premiere
+- http://history.sundance.org/films/469
+- http://www.filmbug.com/db/37043
+- http://film360365.com/festival/event?org=10657&event=34112
+- http://www.oprah.com/omagazine/Oprah-Interviews-Julie-Taymor
+- http://www.disney.co.uk/musicaltheatre/TheLionKing/abouttheshow/julietaymor.jsp
+- http://www.talkinbroadway.com/world/greenbird.html
+- http://www.opera-australia.org.au/discover/features/Opera_Australia_Taymor_Flute
+- http://www.nyc-arts.org/showclips/show/id/143
+- https://charlierose.com/videos/3179
+- https://www.usatoday.com/life/movies/news/2010-05-07-tempest07_ST_N.htm

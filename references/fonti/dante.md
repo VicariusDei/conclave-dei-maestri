@@ -25,3 +25,20 @@ Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnal
 
 ## Verifiche 2026-12-20
 - Date di nascita/morte e dati biografici essenziali confrontati con Wikipedia (EN): https://en.wikipedia.org/wiki/Emma_Dante [C]. Nessuna discrepanza con la scheda. Il contenuto metodologico resta da verificare su fonti A/B.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Emma_Dante (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://www.tagesspiegel.de/kultur/oper-feuersnot-von-richard-strauss-liebesgruesse-aus-sizilien/9398216.html
+- https://variety.com/2013/film/markets-festivals/a-street-in-palermo-review-venice-1200591845/
+- https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0211213&CON_LNG=ENG
+- https://web.archive.org/web/20180512044415/http://operabase.com/a/Emma_Dante/4991
+- http://data.bibliotheken.nl/id/thes/p380487969
+- https://deepl.com/
+- https://translate.google.com/
+- http://operabase.com/a/Emma_Dante/4991
+- https://www.repubblica.it/spettacoli/cinema/2020/08/10/news/le_sorelle_macaluso_di_emma_dante_tre_generazioni_di_donne_a_venezia-264023203/
+- https://opac.sbn.it/nome/RAVV468487
+- https://dbn.bn.org.pl/descriptor-details/9810565654205606
+- https://variety.com/2023/film/global/black-nights-film-festival-emma-dantes-misericordia-1235798988/
+- https://www.performing-arts.eu/discovery/agent/gnd_132036347
+- https://web.archive.org/web/20150520191454/http://www.emmadante.com/

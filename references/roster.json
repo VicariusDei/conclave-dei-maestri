@@ -11,7 +11,8 @@
    "ensemble"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 1938
  },
  {
   "slug": "mejerchold",
@@ -25,7 +26,8 @@
    "corpo"
   ],
   "budget": "medio",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 1940
  },
  {
   "slug": "brecht",
@@ -39,7 +41,8 @@
    "testo"
   ],
   "budget": "medio",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 1956
  },
  {
   "slug": "artaud",
@@ -53,7 +56,8 @@
    "suono"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 1948
  },
  {
   "slug": "grotowski",
@@ -67,7 +71,8 @@
    "spazio-vuoto"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 1999
  },
  {
   "slug": "brook",
@@ -82,7 +87,8 @@
    "interculturale"
   ],
   "budget": "basso",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 2022
  },
  {
   "slug": "barba",
@@ -96,7 +102,7 @@
    "ensemble"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "strehler",
@@ -110,7 +116,8 @@
    "psicologico"
   ],
   "budget": "medio",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 1997
  },
  {
   "slug": "ronconi",
@@ -124,7 +131,8 @@
    "spazio-macchina"
   ],
   "budget": "alto",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 2015
  },
  {
   "slug": "carmelo-bene",
@@ -138,7 +146,8 @@
    "rito-corpo"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "da verificare",
+  "morte": 2002
  },
  {
   "slug": "castellucci",
@@ -166,7 +175,8 @@
    "luce"
   ],
   "budget": "alto",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 2025
  },
  {
   "slug": "kantor",
@@ -180,7 +190,8 @@
    "immagine"
   ],
   "budget": "medio",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 1990
  },
  {
   "slug": "suzuki",
@@ -194,7 +205,7 @@
    "formale"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "ninagawa",
@@ -208,7 +219,8 @@
    "testo"
   ],
   "budget": "alto",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 2016
  },
  {
   "slug": "mnouchkine",
@@ -223,7 +235,7 @@
    "interculturale"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "bausch",
@@ -237,7 +249,8 @@
    "ensemble"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 2009
  },
  {
   "slug": "littlewood",
@@ -251,7 +264,8 @@
    "epico-politico"
   ],
   "budget": "basso",
-  "verifica": "date verificate (C)"
+  "verifica": "date verificate (C)",
+  "morte": 2002
  },
  {
   "slug": "mitchell",
@@ -265,7 +279,7 @@
    "video-cinema"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "bogart",
@@ -293,7 +307,7 @@
    "collage"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "dante",
@@ -363,7 +377,8 @@
    "ensemble"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)",
+  "morte": 1996
  },
  {
   "slug": "sarabhai",
@@ -391,7 +406,7 @@
    "video-cinema"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (C)"
  },
  {
   "slug": "ronen",

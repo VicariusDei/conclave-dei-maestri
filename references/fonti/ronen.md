@@ -8,7 +8,7 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli: A
 - (da cercare)
 
 ## Interviste, articoli, video e pagine web
-- Wikipedia: https://en.wikipedia.org/wiki/Yael_Ronen [C, da aprire]
+- Attenzione: il titolo EN "Yael_Ronen" rimanda a un'altra persona (Yael Renan, scrittrice israeliana). Non usare Wikipedia come fonte finché non si trova la voce corretta. Fonte da cercare: pagina ufficiale del Maxim Gorki Theater [D]
 
 ## Archivi e istituzioni ufficiali
 - Maxim Gorki Theater, Berlino [D]

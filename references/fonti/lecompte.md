@@ -23,3 +23,20 @@ Stato: **bozza da verificare** · Ultimo aggiornamento: 2026-12-20 · Livelli di
 
 ## Da recuperare
 Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnalazioni dalla memoria o da risultati di ricerca visti solo come titolo. Vanno aperte e verificate prima di essere trattate come fatto.
+
+## Riferimenti citati dalla pagina Wikipedia (EN), da aprire
+Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Elizabeth_LeCompte (elenco parziale; non ancora letti: livello C finché non verificati).
+- http://www.unitedstatesartists.org/utility/showPage/index.cfm?objectID=public2,387
+- http://www.gf.org/fellows/8535-elizabeth-lecompte
+- http://www.anonymouswasawoman.org/past-award-winners.html
+- http://www.tcg.org/events/conference/2007/awards.cfm
+- http://ddpaa.org/artist/elizabeth-lecompte
+- http://thewoostergroup.org/
+- http://www.newyorker.com/reporting/2007/10/08/071008fa_fact_kramer
+- http://artforum.com/words/id=27528
+- http://bombsite.com/issues/37/articles/1496
+- http://www.newyorker.com/reporting/2007/10/08/071008fa_fact_kramer?currentPage=all
+- http://www.contactmusic.com/news-article/dafoe-trades-old-love-for-young-new-flame
+- http://www.vogue.it/en/vogue-starscelebsmodels/couples/2010/03/willem-dafoe-and-giada-colagrande
+- https://www.nytimes.com/2016/09/29/theater/elizabeth-lecompte-of-the-wooster-group-wins-the-gish-prize.html
+- https://web.archive.org/web/20140319204210/http://www.gf.org/fellows/8535-elizabeth-lecompte
