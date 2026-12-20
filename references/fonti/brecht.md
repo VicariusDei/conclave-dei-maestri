@@ -39,3 +39,9 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Bertolt_Brecht
 - https://ci.nii.ac.jp/author/DA00463235?l=en
 - https://www.dictionary.com/browse/Brecht
 - http://data.bibliotheken.nl/id/thes/p068361718
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- Brecht on theatre : the development of an aesthetic (Brecht, Bertolt, 1898-1956, ed. 1964): https://archive.org/details/brechtontheatred0000brec
+- Brecht on theatre : the development of an aesthetic (Brecht, Bertolt, 1898-1956, ed. 1964): https://archive.org/details/brechtontheatre0000unse
+- The Messingkauf dialogues (Brecht, Bertolt, 1898-1956, ed. 1965): https://archive.org/details/messingkaufdialo0000brec

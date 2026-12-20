@@ -38,3 +38,7 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Joan_Littlewoo
 - http://www.britishtheatreguide.info/news/JoanLittlewood.htm
 - https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0164826&CON_LNG=ENG
 - http://data.bibliotheken.nl/id/thes/p070412030
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- Joan's book : the autobiography of Joan Littlewood (Littlewood, Joan, ed. 2003): https://archive.org/details/joansbookautobio0000litt

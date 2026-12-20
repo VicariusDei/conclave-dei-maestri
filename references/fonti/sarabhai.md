@@ -32,3 +32,13 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Mallika_Sarabh
 - https://indianexpress.com/article/india/mrinalini-sarabhai-100th-birth-anniversary-some-interesting-facts-about-the-legendary-dancer-5172442/
 - https://ci.nii.ac.jp/author/DA09788738?l=en
 - https://sxca.edu.in/alumni/
+
+## Verifiche 2026-12-20 (ricerca web)
+Anno di nascita 1953 NON confermato dalle fonti viste. Darpana fondata nel 1949 dai genitori; Sarabhai ha interpretato Draupadi nel *Mahabharata* di Brook per circa cinque anni (date discordanti: 1980, 1985 Avignone, 1989 film). Livello B/C.
+- https://weforum.org/people/mallika-sarabhai [B/C, da aprire]
+- https://sangeetnatak.gov.in/public/uploads/awardees/docs/Mallika_Sarabhai.pdf [B/C, da aprire]
+- https://cgih.ucla.edu/cisa/article/203318 [B/C, da aprire]
+- https://www.outlookindia.com/art-entertainment/draupadi-of-peter-brook-s-the-mahabharata-recalls-her-days-with-the-master-news-206583 [B/C, da aprire]
+- https://en.wikipedia.org/wiki/Darpana_Academy_of_Performing_Arts [B/C, da aprire]
+- https://jashm.press.uillinois.edu/25.2/grau_political.html [B/C, da aprire]
+- https://thewire.in/the-arts/peter-brook-the-mahabharata [B/C, da aprire]

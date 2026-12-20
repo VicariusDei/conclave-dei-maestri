@@ -28,3 +28,15 @@ Pagine non consultate in questa sessione: le voci contrassegnate [D] sono segnal
 
 ## Nota 2026-12-20
 Nessuna pagina Wikipedia EN utilizzabile: usare il sito ufficiale e gli articoli accademici sopra.
+
+## Verifiche 2026-12-20 (ricerca web)
+Nascita 1968 a Rio de Janeiro (Holland Festival); compagnia fondata nel 2004 (Odéon). Fonti: festival e teatri, livello B/C.
+- https://hollandfestival.nl/en/christiane-jatahy [B/C, da aprire]
+- https://www.theatre-odeon.eu/en/christiane-jatahy [B/C, da aprire]
+- https://www.festwochen.at/en/christiane-jatahy [B/C, da aprire]
+- https://www.narodni-divadlo.cz/en/artist/christiane-jatahy [B/C, da aprire]
+- https://www.schauspielhaus.ch/en/personen/1727/christiane-jatahy [B/C, da aprire]
+- https://hebbel-am-ufer.de/en/programme/artist/adetail/christiane-jatahy [B/C, da aprire]
+- https://temporada-alta.com/en/artists/christiane-jatahy-en/ [B/C, da aprire]
+- https://revistas.usp.br/salapreta/article/download/106235/107043/194230 [B/C, da aprire]
+- https://periodicos.usp.br/aspas/article/download/184814/178660/533325 [B/C, da aprire]

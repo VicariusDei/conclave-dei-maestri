@@ -31,3 +31,7 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Katie_Mitchell
 - https://www.operabase.com/a/Katie-Mitchell/9562/en
 - https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0156057&CON_LNG=ENG
 - https://web.archive.org/web/20191028172555/https://www.theguardian.com/lifeandstyle/2010/nov/27/katie-mitchell-national-theatre
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- The director's craft : a handbook for the theatre (Mitchell, Katie, ed. 2009): https://archive.org/details/directorscraftha0000mitc

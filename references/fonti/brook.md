@@ -38,3 +38,10 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Peter_Brook (e
 - https://web.archive.org/web/20120303015344/http://www.dandavidprize.org/index.php/laureates/laureates-2005/65-2005-present-the-performing-arts-film-theater-dance-music/102-peter-brook.html
 - https://web.archive.org/web/20110726224721/http://www.caravanmagazine.in/Story/425/The-Mahabharata-of-Our-Times.html
 - https://www.independent.co.uk/arts-entertainment/theatre-dance/features/peter-brook-the-director-who-wrote-the-book-919192.html
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- The empty space. (Peter Brook, ed. 1984): https://archive.org/details/emptyspace00broo
+- The empty space (Brook, Peter, ed. 1996): https://archive.org/details/emptyspace0000broo_b6d2
+- The shifting point... 1946-1987 (Brook, Peter, ed. 1989): https://archive.org/details/shiftingpoint19400broo
+- The shifting point : forty years of theatrical exploration, 1946-1987 (Brook, Peter, ed. 1988): https://archive.org/details/shiftingpointfor0000broo_i0f2

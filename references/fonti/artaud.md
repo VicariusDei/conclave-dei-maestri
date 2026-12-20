@@ -32,3 +32,7 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Antonin_Artaud
 - http://www.waste.org/bauhaus/l/antoninartaud.html
 - https://web.archive.org/web/20160131205336/http://www.projectiradio.com/e-elias-merhige-the-best-apple-youll-ever-eat-the-outer-dark-episode-29-january-28-2016/
 - https://archive.org/details/theatreofprotest0000bott
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- The theatre and its double: essays; (Artaud, Antonin, 1896-1948, ed. 1970): https://archive.org/details/theatreitsdouble0000arta

@@ -30,3 +30,7 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Tadashi_Suzuki
 - https://kopkatalogs.lv/F?func=direct&local_base=lnc10&doc_number=000037775&P_CON_LNG=ENG
 - http://data.bibliotheken.nl/id/thes/p288385985
 - https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0251925&CON_LNG=ENG
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- The way of acting : the theatre writings of Tadashi Suzuki (['Suzuki, Tadashi, 1939- cn', 'Suzuki, Tadashi, 1939- Clytemnestra. 1986. cn'], ed. 1986): https://archive.org/details/wayofactingt00suzu

@@ -32,3 +32,8 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Eugenio_Barba 
 - https://kopkatalogs.lv/F?func=direct&local_base=lnc10&doc_number=000016973&P_CON_LNG=ENG
 - https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jn20000700115&CON_LNG=ENG
 - http://data.bibliotheken.nl/id/thes/p072083662
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- The paper canoe : a guide to theatre anthropology (Barba, Eugenio, ed. 1995): https://archive.org/details/papercanoeguidet0000barb
+- The secret art of the performer : a dictionary of theatre anthropology (['Barba, Eugenio', 'Savarese, Nicola, 1945-', 'International School of Theatre Anthropology (Holstebro, Denmark)'], ed. 1991): https://archive.org/details/secretartofperfo00barbrich

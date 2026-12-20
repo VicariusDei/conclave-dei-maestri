@@ -37,3 +37,7 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Tadeusz_Kantor
 - https://culture.pl/en/artist/tadeusz-kantor
 - http://www.cricoteka.pl/pl/en/
 - https://culture.pl/en/event/the-water-hen-kantor-demarco-and-the-edinburgh-festival
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- A journey through other spaces : essays and manifestos, 1944-1990 (Kantor, Tadeusz, 1915-1990, ed. 1993): https://archive.org/details/journeythroughot0000kant

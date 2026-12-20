@@ -32,3 +32,8 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Efua_Sutherlan
 - http://mmofraghana.org/about/board-of-directors/
 - http://www.news24.com/SouthAfrica/News/US-anti-apartheid-activist-dies-20100106
 - https://web.archive.org/web/20081229154543/http://www.kirjasto.sci.fi/efuasut.htm
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- the-Marriage-of-Anansewa-Efua-T-Sutherland (Efua sutherland, ed. s.d.): https://archive.org/details/the-Marriage-of-Anansewa-Efua-T-Sutherland
+- The marriage of Anansewa (Efua Theodora Sutherland, ed. 1980): https://archive.org/details/marriageofananse0000efua

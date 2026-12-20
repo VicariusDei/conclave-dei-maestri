@@ -35,3 +35,8 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Anne_Bogart (e
 - https://web.archive.org/web/20180718204909/https://www.leverhulme.ac.uk/sites/default/files/VP%20March%202018_v2.pdf
 - http://data.bibliotheken.nl/id/thes/p301928479
 - https://ci.nii.ac.jp/author/DA13146949?l=en
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- A director prepares : seven essays on art and theatre (Bogart, Anne, 1951-, ed. 2001): https://archive.org/details/directorprepares0000boga
+- The viewpoints book : a practical guide to viewpoints and composition (Bogart, Anne, 1951-, ed. 2005): https://archive.org/details/viewpointsbookpr0000boga

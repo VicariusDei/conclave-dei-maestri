@@ -146,7 +146,7 @@
    "rito-corpo"
   ],
   "budget": "medio",
-  "verifica": "da verificare",
+  "verifica": "date verificate (C)",
   "morte": 2002
  },
  {
@@ -349,7 +349,7 @@
    "documentario"
   ],
   "budget": "medio",
-  "verifica": "da verificare"
+  "verifica": "date verificate (B/C)"
  },
  {
   "slug": "taymor",
@@ -392,7 +392,7 @@
    "narrazione-comunita"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "nascita da verificare"
  },
  {
   "slug": "arias",
@@ -420,7 +420,7 @@
    "ensemble"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "date verificate (B/C)"
  },
  {
   "slug": "gornicka",
@@ -434,6 +434,6 @@
    "voce"
   ],
   "budget": "basso",
-  "verifica": "da verificare"
+  "verifica": "nascita da fonte unica (B)"
  }
 ]

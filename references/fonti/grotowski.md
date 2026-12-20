@@ -29,3 +29,8 @@ Raccolti il 2026-12-20 dalla pagina https://en.wikipedia.org/wiki/Jerzy_Grotowsk
 - http://data.bibliotheken.nl/id/thes/p070000786
 - https://www.thefirstnews.com/article/jerzy-grotowski-eccentric-genius-who-reinvented-theatre-1621
 - https://web.archive.org/web/20130915122339/http://www.culture.pl/web/english/resources-theatre-full-page/-/eo_event_asset_publisher/eAN5/content/jerzy-grotowski
+
+## Edizioni catalogate su Internet Archive (2026-12-20)
+Confermano l'esistenza delle edizioni; molte sono in prestito digitale e non scaricabili liberamente. Non copiare testi: consultare, riassumere e citare con brevità. [B]
+- Towards a poor theatre (Jerzy Grotowski, ed. 1969): https://archive.org/details/towardspoortheat0000jerz
+- Towards a poor theatre (Grotowski, Jerzy, 1933-1999, author, ed. 1975): https://archive.org/details/towardspoortheat0000grot
