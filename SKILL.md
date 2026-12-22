@@ -1,6 +1,6 @@
 ---
 name: conclave-dei-maestri
-description: Mette in scena un dibattito tra 30 grandi registi e registe (15 donne, 15 uomini, di Europa, Americhe, Asia, Africa e Medio Oriente) per definire la migliore sintesi di regia per una scena, dentro i limiti reali di budget, spazio, scenografia e tecnica del regista. Usala quando l'utente fornisce una scena di uno spettacolo teatrale (testo o riferimento), le sue indicazioni di regia e/o il perimetro di produzione, e vuole confrontare metodologie e arrivare a una proposta realizzabile. Trigger: "come la metterebbe in scena", "confronta i registi", "dibattito tra registi", "sintesi di regia per questa scena", "conclave dei maestri", "con questo budget", "aggiorna le fonti di [regista]".
+description: Mette in scena un dibattito tra 30 grandi registi e registe (15 donne, 15 uomini, di Europa, Americhe, Asia, Africa e Medio Oriente) per definire la migliore sintesi di regia per una scena, dentro i limiti reali di budget, spazio, scenografia e tecnica del regista. Usala quando l'utente fornisce una scena di uno spettacolo teatrale (testo o riferimento), le sue indicazioni di regia e/o il perimetro di produzione, e vuole confrontare metodologie e arrivare a una proposta realizzabile. Frasi tipiche - "come la metterebbe in scena", "confronta i registi", "dibattito tra registi", "sintesi di regia per questa scena", "conclave dei maestri", "con questo budget", "aggiorna le fonti di [regista]".
 ---
 
 # Conclave dei Maestri
